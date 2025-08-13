@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 function Navbar() {
   return (
@@ -8,32 +9,32 @@ function Navbar() {
         style={{ paddingLeft: "150px", paddingRight: "150px" }}
       >
         {/* Logo on left */}
-        <a className="navbar-brand" href="https://www.google.com">
+        <Link className="navbar-brand" href="https://www.google.com" to="/">
           <img
             src="media/images/logo.svg"
             alt="logo"
             style={{ width: "150px" }}
           />
-        </a>
- 
+        </Link>
+
         <div className="collapse navbar-collapse justify-content-end" id="navbarNav">
-         <ul className="navbar-nav">
-  <li className="nav-item active mx-3">
-    <a className="nav-link" href="https://www.google.com">Signup</a>
-  </li>
-  <li className="nav-item active mx-3">
-    <a className="nav-link" href="https://www.google.com">About</a>
-  </li>
-  <li className="nav-item active mx-3">
-    <a className="nav-link" href="https://www.google.com">Product</a>
-  </li>
-  <li className="nav-item mx-3">
-    <a className="nav-link" href="https://www.google.com">Pricing</a>
-  </li>
-  <li className="nav-item mx-3">
-    <a className="nav-link" href="https://www.google.com">Support</a>
-   </li>
-   </ul>
+          <ul className="navbar-nav">
+            <li className="nav-item active mx-3">
+              <Link className="nav-link" href="https://www.google.com" to="signup">Signup</Link>
+            </li>
+            <li className="nav-item active mx-3">
+              <Link className="nav-link" href="https://www.google.com" to="about">About</Link>
+            </li>
+            <li className="nav-item active mx-3">
+              <Link className="nav-link" href="https://www.google.com" to="product">Product</Link>
+            </li>
+            <li className="nav-item mx-3">
+              <Link className="nav-link" href="https://www.google.com" to="pricing">pricing</Link>
+            </li>
+            <li className="nav-item mx-3">
+              <Link className="nav-link" href="https://www.google.com" to="support">Support</Link>
+            </li>
+          </ul>
         </div>
       </nav>
     </>
